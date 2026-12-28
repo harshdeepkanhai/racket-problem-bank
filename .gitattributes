@@ -1,3 +1,2 @@
-# DrRacket saves these files in its WXME editor format.
 # Keep LF everywhere so line ending changes never show up as diffs.
 *.rkt text eol=lf linguist-language=Racket
