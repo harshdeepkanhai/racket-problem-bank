@@ -17,10 +17,14 @@ Later modules of the course are not in this repository.
 ## Running a solution
 
 1. Install [Racket](https://racket-lang.org/), which includes DrRacket.
-2. Open a file in DrRacket, version 6.10.1 or later.
+2. Open a file in DrRacket.
 3. Press **Run**. Any `check-expect` tests in the file run automatically.
 
-The files use DrRacket's own editor format, so they look garbled on GitHub and in most text editors. Read them in DrRacket.
+The files are plain text, so any editor works. For VS Code, the [Magic Racket](https://marketplace.visualstudio.com/items?itemName=evzen-wybitul.magic-racket) extension adds syntax highlighting. Keep the `#reader` line at the top of each file, because it tells Racket which teaching language to use.
+
+Running `racket file.rkt` does not report `check-expect` failures. Use DrRacket to see test results.
+
+Pictures from the problem statements are in the `images/` directory next to the files that mention them. Pasting an image or comment box into a file in DrRacket switches that file back to DrRacket's own editor format, so use `;;` comments instead.
 
 ## Problems
 
