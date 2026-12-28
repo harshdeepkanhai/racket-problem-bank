@@ -14,9 +14,11 @@
 ;; ;; String -> String
 ;; ;; pluralizes str by appending "s" to the end
 
-(define (pluralize-stubs str)
-  "")
-(define (pluralize-stubs str)
-  "s")
-(define (pluralize-stubs s)
-  str)
+;(define (pluralize-stubs str)  ;stub 1
+;  "")
+
+;(define (pluralize-stubs str)  ;stub 2
+;  "s")
+
+;(define (pluralize-stubs str)  ;stub 3
+;  str)
