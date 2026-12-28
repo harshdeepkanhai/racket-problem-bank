@@ -1,0 +1,11 @@
+# Racket build output
+compiled/
+
+# DrRacket backup and autosave files
+*~
+\#*\#
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
